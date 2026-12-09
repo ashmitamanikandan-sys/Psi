@@ -298,7 +298,7 @@ export const LandingPage: React.FC = () => {
             Experiments
           </Link>
           <a
-            href="https://github.com/ashmitamanikandan-sys/psi"
+            href="https://github.com/ashmitamanikandan-sys/Psi"
             target="_blank"
             rel="noreferrer"
             style={{ color: 'var(--psi-text-secondary)', textDecoration: 'none', fontSize: 13 }}
@@ -942,7 +942,7 @@ export const LandingPage: React.FC = () => {
             Documentation
           </button>
           <a
-            href="https://github.com/ashmitamanikandan-sys/psi"
+            href="https://github.com/ashmitamanikandan-sys/Psi"
             target="_blank"
             rel="noreferrer"
             style={{ color: 'var(--psi-text-secondary)', textDecoration: 'none' }}
